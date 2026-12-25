@@ -1,0 +1,46 @@
+{
+  "title": "Hong Kong Insurance Market Statistics, Participating Policy Regulatory Framework (GL16 & Illustration Caps), and Policyholder Complaints Dataset (2021–2026)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "description": "<p><strong>English Abstract:</strong> This open dataset compiles structured, publicly verifiable statistics and regulatory milestones concerning the Hong Kong insurance industry from 2021 to 2026, curated for Traditional Chinese readers, researchers, and cross-border policyholders. It comprises three normalized UTF-8 CSV tables: (1) Hong Kong Insurance Authority (IA) market gross premiums, long-term new office premiums, and QDAP statistics (2021–H1 2026), separating provisional and annual official bases; (2) statutory basis (Cap. 41 Insurance Ordinance) and participating policy regulatory reforms including illustration rate caps (effective 1 July 2025), intermediary remuneration spreading (effective 1 January 2026), revised GL16 (effective 31 March 2026), and GL34 Section 4 linkage (effective 30 June 2026); and (3) verbatim-verified 5-year Insurance Complaints Bureau (ICB) complaint volumes, compensation payouts, panel rulings (2021–2025), the HK$1.5 million jurisdiction limit effective 1 January 2025, and non-Hong Kong resident eligibility. No individual insurance products are promoted, rated, or compared.</p><p><strong>繁體中文摘要：</strong>本開放數據集彙整 2021 至 2026 年香港保險業市場統計、分紅保單監管改革與保戶客訴調解數據，包含三張標準化 UTF-8 CSV 表格：（1）香港保監局（IA）歷年市場毛保費、長期業務新造保費與 QDAP 統計（明確區分臨時統計與正式年度統計口徑）；（2）香港《保險業條例》（Cap. 41）法源及分紅保單監管新規（2025-07-01 演示利率上限、2026-01-01 佣金分攤 5 年實務指引、2026-03-31 修訂版 GL16 與 2026-06-30 GL34 第 4 節連動條文）；（3）已逐頁核對官方新聞稿原頁之香港保險投訴局（ICB）2021–2025 客訴件數、獲賠統計、評審委員會裁決摘要、2025-01-01 起調升至 HK$150 萬之審理上限及非香港居民免費申訴資格。本數據集不含任何單一保險公司或特定商品之推薦、評比或招攬資訊。</p>",
+  "creators": [
+    {
+      "name": "Chen, Kuang Yuan",
+      "affiliation": "Prosperity Knowledge Hub Limited",
+      "orcid": "0009-0009-9627-0833"
+    },
+    {
+      "name": "Prosperity Knowledge Hub Limited",
+      "affiliation": "Prosperity Knowledge Hub Limited"
+    }
+  ],
+  "keywords": [
+    "Hong Kong insurance",
+    "Insurance Authority",
+    "Insurance Complaints Bureau",
+    "GL16",
+    "GL34",
+    "participating policy",
+    "illustration rate cap",
+    "new office premiums",
+    "policyholder complaints",
+    "香港保險",
+    "分紅保單",
+    "演示利率上限",
+    "香港保監局",
+    "香港保險投訴局",
+    "新造保費"
+  ],
+  "license": "cc-by-4.0",
+  "language": "zho",
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://hkoiu.com/",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-report"
+    }
+  ],
+  "notes": "Version 1.0.0 baseline. All ICB statistics (2021–2025), ICB terms/eligibility, DATA.GOV.HK provider catalog, and HKeL Cap. 41 were directly verified verbatim on official primary pages on 2026-12-25. IA rows in tables 1 and 2 are transparently marked pending direct primary-page check due to a Cloudflare security verification challenge encountered on www.ia.org.hk on 2026-12-25, and will be upgraded in v1.0.1."
+}
