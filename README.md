@@ -7,8 +7,9 @@
 **Lead Author / 研究主持：** Kuang Yuan Chen（ORCID: https://orcid.org/0009-0009-9627-0833 ）  
 **Version / 版本：** `v1.0.0` (Released: `2026-12-25`)  
 **License / 授權條款：** [CC BY 4.0](LICENSE)  
-**DOI (Version 1.0.0):** *(Pending Zenodo minting upon `v1.0.0` GitHub Release — to be updated immediately after release)*  
-**Concept DOI (All versions):** *(Pending Zenodo minting upon `v1.0.0` GitHub Release)*
+**DOI (Version 1.0.0):** https://doi.org/10.5281/zenodo.25628392 (`10.5281/zenodo.25628392`)      
+**Concept DOI (All versions):** https://doi.org/10.5281/zenodo.25628391 (`10.5281/zenodo.25628391`)    
+**Zenodo Record:** https://zenodo.org/records/25628392
 
 ---
 
@@ -68,8 +69,8 @@ Every row carries an explicit `verification_status` and `last_checked_date`:
 ## 5. Companion Guide & Citation / 中文導讀與引用格式
 
 - **Companion Guide（香港保險通中文完整導讀頁）:** https://hkoiu.com/
-- **Suggested Citation (to be updated with live Zenodo DOI after Release):**
-  > Chen, K. Y., & Prosperity Knowledge Hub Limited. (2026). *Hong Kong Insurance Market Statistics, Participating Policy Regulatory Framework (GL16 & Illustration Caps), and Policyholder Complaints Dataset (2021–2026)* (Version 1.0.0) [Dataset]. GitHub / Zenodo. https://github.com/prosperity-knowledge-hub/hk-insurance-regulatory-data
+- **Suggested Citation:**
+    > Chen, K. Y., & Prosperity Knowledge Hub Limited. (2026). *Hong Kong Insurance Market Statistics, Participating Policy Regulatory Framework (GL16 & Illustration Caps), and Policyholder Complaints Dataset (2021–2026)* (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25628392
 
 ---
 
